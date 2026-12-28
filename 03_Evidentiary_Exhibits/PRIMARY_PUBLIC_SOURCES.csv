@@ -1,0 +1,4 @@
+source_id,portal_name,url,type,status,notes
+NORTH-AMERIC-SRC-001,"Rigsarkivet (Danish National Archives)",,portal,PENDING_CAPTURE,Seed portal - verify URL and capture per Phase F
+NORTH-AMERIC-SRC-002,"Greenlandic home-government records (verify)",,portal,PENDING_CAPTURE,Seed portal - verify URL and capture per Phase F
+NORTH-AMERIC-SRC-003,"Inuit Circumpolar Council records (verify)",,portal,PENDING_CAPTURE,Seed portal - verify URL and capture per Phase F
